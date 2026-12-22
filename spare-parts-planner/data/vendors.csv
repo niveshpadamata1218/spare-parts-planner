@@ -1,0 +1,10 @@
+vendor_id,vendor_name,region_served,part_class_specialty,avg_lead_time_days,reliability_pct,on_time_pct,cost_index,historical_delay_count
+V-001,Western Industrial Supplies,Western,fast-moving,8,96,95,0.92,2
+V-002,Western Aero Components,Western,slow-moving,12,93,91,0.88,4
+V-003,Western Precision Parts,Western,intermittent,10,95,94,1.02,3
+V-004,Eastern Aviation Supply,Eastern,fast-moving,14,92,90,0.86,5
+V-005,Eastern Maintenance Group,Eastern,slow-moving,11,94,93,0.95,3
+V-006,Eastern Parts Network,Eastern,intermittent,16,89,87,0.83,7
+V-007,Central Aircraft Solutions,Central,fast-moving,9,97,96,0.94,1
+V-008,Central Fleet Supply,Central,slow-moving,13,91,89,0.9,6
+V-009,Central Repair Logistics,Central,intermittent,15,90,88,0.84,5
